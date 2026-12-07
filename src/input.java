@@ -3,12 +3,14 @@ import java.util.Scanner;
 public class input {
      public static void main() {
 
-        Scanner sc = new Scanner(System.in);
+       Scanner sc = new Scanner(System.in);
+         System.out.println("Enter the number ;-");
+       int first = sc.nextInt();
 
-        System.out.println("Enter the number ");
+         System.out.println("Enter the second :-");
+         int second = sc.nextInt();
 
-        String name = sc.next();
 
-        System.out.println("hi "+name);
+        System.out.println(first+second);
     }
 }
